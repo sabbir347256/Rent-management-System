@@ -14,7 +14,7 @@ import { LogIn, ShieldCheck, User, LogOut, MessageCircle, MoreHorizontal } from 
 import { MdFavorite } from "react-icons/md";
 import { useQuery } from "@tanstack/react-query";
 import useLogout from "../../utils/useLogout";
-import { Toaster } from "react-hot-toast";
+import toast, { Toaster } from "react-hot-toast";
 
 const Navbar = () => {
   const { user, role } = useContext(AuthProvider);
@@ -93,11 +93,11 @@ const Navbar = () => {
   const navItems = [
     { name: "Home", path: "/", icon: <FaHome /> },
     { name: "Properties", path: "/properties", icon: <FaBuilding /> },
-    {
-      name: "Rent Prediction",
-      path: "/rent-prediction",
-      icon: <FaChartLine />,
-    },
+    // {
+    //   name: "Rent Prediction",
+    //   path: "/rent-prediction",
+    //   icon: <FaChartLine />,
+    // },
     { name: "About", path: "/about", icon: <FaInfoCircle /> },
   ];
 

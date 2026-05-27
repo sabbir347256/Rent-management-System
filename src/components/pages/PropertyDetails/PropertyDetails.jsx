@@ -245,7 +245,7 @@ const PropertyDetails = () => {
         });
       }
     } catch (error) {
-      toast.error("Something went wrong", { id: loadingToast });
+      toast.error("Something went wrong" ,error, { id: loadingToast });
     }
   };
 
@@ -483,7 +483,7 @@ const PropertyDetails = () => {
                     className="w-full bg-emerald-500 text-white py-4 rounded-2xl font-black flex items-center justify-center gap-2 hover:bg-emerald-600 transition shadow-lg shadow-emerald-100 group"
                   >
                     <Send className="w-5 h-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition" />{" "}
-                    Open Messenger
+                    Chat With Manager
                   </button>
                 </div>
 
