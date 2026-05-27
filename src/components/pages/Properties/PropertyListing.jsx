@@ -9,7 +9,7 @@ const PropertyListing = ({searchParams, setSearchParams }) => {
   const { data: propertyData, isLoading } = useQuery({
     queryKey: ['properties', searchParams.toString()],
     queryFn: async () => {
-      const response = await fetch(`http://localhost:5000/api/v1/property?${searchParams.toString()}`);
+      const response = await fetch(`https://rent-server-pqis.onrender.com/api/v1/property?${searchParams.toString()}`);
       if (!response.ok) throw new Error("Network response was not ok");
       return response.json();
     }

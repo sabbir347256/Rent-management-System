@@ -36,7 +36,7 @@ const Navbar = () => {
     queryFn: async () => {
       const token = localStorage.getItem("accessToken");
       const response = await fetch(
-        `http://localhost:5000/api/v1/user/get-profile`,
+        `https://rent-server-pqis.onrender.com/api/v1/user/get-profile`,
         {
           headers: { "Authorization": `Bearer ${token}` }
         }
@@ -56,7 +56,7 @@ const Navbar = () => {
         console.log('not route')
         return
       };
-      const res = await fetch(`http://localhost:5000/api/v1/messages/inbox/${user?.userId}`);
+      const res = await fetch(`https://rent-server-pqis.onrender.com/api/v1/messages/inbox/${user?.userId}`);
       const data = await res.json();
       console.log(data)
       if (data.success) setNotifications(data.data);

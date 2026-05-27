@@ -8,7 +8,7 @@ const ManagerRating = () => {
     const fetchReviews = async () => {
         try {
             const token = localStorage.getItem('accessToken');
-            const response = await fetch('http://localhost:5000/api/v1/review/my-reviews', {
+            const response = await fetch('https://rent-server-pqis.onrender.com/api/v1/review/my-reviews', {
                 method: 'GET',
                 headers: {
                     'Authorization': `Bearer ${token}`,
@@ -33,7 +33,7 @@ const ManagerRating = () => {
     const handleDelete = async (id) => {
         try {
             const token = localStorage.getItem('accessToken');
-            const response = await fetch(`http://localhost:5000/api/v1/review/${id}`, {
+            const response = await fetch(`https://rent-server-pqis.onrender.com/api/v1/review/${id}`, {
                 method: 'DELETE',
                 headers: {
                     'Authorization': `Bearer ${token}`,

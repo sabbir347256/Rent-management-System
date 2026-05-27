@@ -12,7 +12,7 @@ const CompareProperty = () => {
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        fetch(`http://localhost:5000/api/v1/property/${id}`)
+        fetch(`https://rent-server-pqis.onrender.com/api/v1/property/${id}`)
             .then((res) => res.json())
             .then((result) => {
                 setBaseProperty(result.data);
@@ -24,7 +24,7 @@ const CompareProperty = () => {
         e.preventDefault();
         try {
             const res = await fetch(
-                `http://localhost:5000/api/v1/property/compare/searchTerm?name=${encodeURIComponent(searchTerm)}`
+                `https://rent-server-pqis.onrender.com/api/v1/property/compare/searchTerm?name=${encodeURIComponent(searchTerm)}`
             );
             const result = await res.json();
             if (result.success && result.data) {

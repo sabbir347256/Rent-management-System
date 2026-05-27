@@ -20,7 +20,7 @@ const SingleCard = ({ data }) => {
 
       const token = localStorage.getItem("accessToken");
       try {
-        const response = await fetch(`http://localhost:5000/api/v1/favourite/check?userId=${user.userId}&propertyId=${data._id}`, {
+        const response = await fetch(`https://rent-server-pqis.onrender.com/api/v1/favourite/check?userId=${user.userId}&propertyId=${data._id}`, {
           headers: { "Authorization": `Bearer ${token}` }
         });
         const result = await response.json();
@@ -49,7 +49,7 @@ const SingleCard = ({ data }) => {
     };
 
     try {
-      const response = await fetch("http://localhost:5000/api/v1/favourite/toggle", {
+      const response = await fetch("https://rent-server-pqis.onrender.com/api/v1/favourite/toggle", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

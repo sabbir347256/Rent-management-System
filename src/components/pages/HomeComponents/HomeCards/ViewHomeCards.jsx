@@ -7,7 +7,7 @@ const ViewHomeCards = () => {
   const { data: property = [], isLoading, refetch } = useQuery({
     queryKey: ['GET'],
     queryFn: () => {
-      return fetch('http://localhost:5000/api/v1/property')
+      return fetch('https://rent-server-pqis.onrender.com/api/v1/property')
         .then(res => res.json())
         .then(data => {
           return data;

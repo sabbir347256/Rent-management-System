@@ -27,7 +27,7 @@ const PendingManager = () => {
     queryFn: async () => {
       const token = localStorage.getItem("accessToken");
       const res = await fetch(
-        `http://localhost:5000/api/v1/user/pending-manager?searchTerm=${searchTerm}&page=${page}&limit=${limit}`,
+        `https://rent-server-pqis.onrender.com/api/v1/user/pending-manager?searchTerm=${searchTerm}&page=${page}&limit=${limit}`,
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -44,7 +44,7 @@ const PendingManager = () => {
     mutationFn: async ({ id, status }) => {
       const token = localStorage.getItem("accessToken");
       const res = await fetch(
-        `http://localhost:5000/api/v1/user/update-status/${id}`,
+        `https://rent-server-pqis.onrender.com/api/v1/user/update-status/${id}`,
         {
           method: "PATCH",
           headers: {

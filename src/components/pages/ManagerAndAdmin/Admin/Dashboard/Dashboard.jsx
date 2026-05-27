@@ -16,10 +16,10 @@ import { BarChart, Bar, ResponsiveContainer, XAxis, Cell } from "recharts";
 import { useFetchQuery } from "../../../../utils/useFetchQuery";
 
 const Dashboard = () => {
-  const { data: allBooking, isLoading, isError } = useFetchQuery('getbooking', 'http://localhost:5000/api/v1/booking');
-  const { data: Allusers } = useFetchQuery('alluser', 'http://localhost:5000/api/v1/user/all-users');
-  const { data: AllManager } = useFetchQuery('allmanager', 'http://localhost:5000/api/v1/user/all-manager');
-  const { data: allProperty } = useFetchQuery('allproperty', 'http://localhost:5000/api/v1/property');
+  const { data: allBooking, isLoading, isError } = useFetchQuery('getbooking', 'https://rent-server-pqis.onrender.com/api/v1/booking');
+  const { data: Allusers } = useFetchQuery('alluser', 'https://rent-server-pqis.onrender.com/api/v1/user/all-users');
+  const { data: AllManager } = useFetchQuery('allmanager', 'https://rent-server-pqis.onrender.com/api/v1/user/all-manager');
+  const { data: allProperty } = useFetchQuery('allproperty', 'https://rent-server-pqis.onrender.com/api/v1/property');
 
   const approvedManager = AllManager?.data?.filter(data => (data?.isApproved === false));
 

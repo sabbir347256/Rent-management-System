@@ -35,7 +35,7 @@ const Signup = () => {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/v1/user/register",
+        "https://rent-server-pqis.onrender.com/api/v1/user/register",
         {
           method: "POST",
           body: formData,

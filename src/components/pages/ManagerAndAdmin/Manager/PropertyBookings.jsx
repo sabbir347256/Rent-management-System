@@ -19,7 +19,7 @@ const PropertyBookings = () => {
   const fetchBookings = async (query = "") => {
     try {
       const token = localStorage.getItem("accessToken");
-      const url = `http://localhost:5000/api/v1/booking/get-manager-booking?searchTerm=${query}`;
+      const url = `https://rent-server-pqis.onrender.com/api/v1/booking/get-manager-booking?searchTerm=${query}`;
 
       const response = await fetch(url, {
         headers: {
@@ -50,7 +50,7 @@ const PropertyBookings = () => {
     try {
       const token = localStorage.getItem("accessToken");
       const response = await fetch(
-        `http://localhost:5000/api/v1/booking/update-status/${id}`,
+        `https://rent-server-pqis.onrender.com/api/v1/booking/update-status/${id}`,
         {
           method: "PATCH",
           headers: {

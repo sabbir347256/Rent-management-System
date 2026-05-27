@@ -49,7 +49,7 @@ const AdminLayout = () => {
     const token = localStorage.getItem("accessToken");
     try {
       const response = await fetch(
-        "http://localhost:5000/api/v1/user/get-profile",
+        "https://rent-server-pqis.onrender.com/api/v1/user/get-profile",
         {
           method: "GET",
           headers: {

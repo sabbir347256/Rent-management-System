@@ -26,7 +26,7 @@ const Messenger = () => {
             if (!senderId || !receiverId) return;
             try {
                 const response = await fetch(
-                    `http://localhost:5000/api/v1/messages/${senderId}/${receiverId}`
+                    `https://rent-server-pqis.onrender.com/api/v1/messages/${senderId}/${receiverId}`
                 );
                 const resData = await response.json();
                 if (resData.success) {

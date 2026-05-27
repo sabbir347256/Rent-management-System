@@ -72,7 +72,7 @@ const PropertyDetails = () => {
       if (!property?.user?._id) return { data: { totalProperties: 0 } };
 
       const res = await fetch(
-        `http://localhost:5000/api/v1/property/count/${property.user._id}`,
+        `https://rent-server-pqis.onrender.com/api/v1/property/count/${property.user._id}`,
         {
           method: "GET",
           headers: {
@@ -96,7 +96,7 @@ const PropertyDetails = () => {
         setLoading(true);
 
         const response = await fetch(
-          `http://localhost:5000/api/v1/property/${id}`,
+          `https://rent-server-pqis.onrender.com/api/v1/property/${id}`,
         );
 
         if (!response.ok) {
@@ -121,7 +121,7 @@ const PropertyDetails = () => {
 
       try {
         const response = await fetch(
-          `http://localhost:5000/api/v1/review/average-rating/${property.user._id}`
+          `https://rent-server-pqis.onrender.com/api/v1/review/average-rating/${property.user._id}`
         );
         const result = await response.json();
 
@@ -151,7 +151,7 @@ const PropertyDetails = () => {
       };
 
       const response = await fetch(
-        "http://localhost:5000/api/v1/booking/property",
+        "https://rent-server-pqis.onrender.com/api/v1/booking/property",
         {
           method: "POST",
           headers: {
@@ -187,7 +187,7 @@ const PropertyDetails = () => {
       try {
         const token = localStorage.getItem("accessToken");
         const response = await fetch(
-          `http://localhost:5000/api/v1/review/user-rating?userId=${user.userId}&managerId=${property.user._id}`,
+          `https://rent-server-pqis.onrender.com/api/v1/review/user-rating?userId=${user.userId}&managerId=${property.user._id}`,
           {
             headers: {
               Authorization: `Bearer ${token}`,
@@ -217,7 +217,7 @@ const PropertyDetails = () => {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/v1/review/rating",
+        "https://rent-server-pqis.onrender.com/api/v1/review/rating",
         {
           method: "PATCH",
           headers: {

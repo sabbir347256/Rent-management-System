@@ -14,7 +14,7 @@ const RelatedProperties = ({ city, currentPropertyId }) => {
             try {
                 setLoading(true);
                 const response = await fetch(
-                    `http://localhost:5000/api/v1/property?searchTerm=${city}`
+                    `https://rent-server-pqis.onrender.com/api/v1/property?searchTerm=${city}`
                 );
                 const result = await response.json();
                 if (result.success && result.data) {

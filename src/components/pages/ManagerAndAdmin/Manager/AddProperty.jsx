@@ -60,7 +60,7 @@ const AddProperty = () => {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/v1/property/create-property",
+        "https://rent-server-pqis.onrender.com/api/v1/property/create-property",
         {
           method: "POST",
           headers: {

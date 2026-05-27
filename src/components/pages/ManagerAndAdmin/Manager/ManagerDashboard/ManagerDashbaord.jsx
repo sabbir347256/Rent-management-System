@@ -17,9 +17,9 @@ import { useFetchQuery } from "../../../../utils/useFetchQuery";
 
 
 const ManagerDashbaord = () => {
-    const { data: allBooking, isLoading, isError } = useFetchQuery('getbooking', 'http://localhost:5000/api/v1/booking/get-manager-booking');
-    const { data: Allusers } = useFetchQuery('users', 'http://localhost:5000/api/v1/property/own-property');
-    const { data: allReviews } = useFetchQuery('allReviews', 'http://localhost:5000/api/v1/review/my-reviews');
+    const { data: allBooking, isLoading, isError } = useFetchQuery('getbooking', 'https://rent-server-pqis.onrender.com/api/v1/booking/get-manager-booking');
+    const { data: Allusers } = useFetchQuery('users', 'https://rent-server-pqis.onrender.com/api/v1/property/own-property');
+    const { data: allReviews } = useFetchQuery('allReviews', 'https://rent-server-pqis.onrender.com/api/v1/review/my-reviews');
 
     const pendingBooking = allBooking?.data?.filter(data => (data?.status === "pending"));
 

@@ -13,8 +13,8 @@ const MyProperties = () => {
       const token = localStorage.getItem("accessToken");
       console.log(token)
       const url = searchTerm
-        ? `http://localhost:5000/api/v1/property/own-property?searchTerm=${searchTerm}`
-        : "http://localhost:5000/api/v1/property/own-property";
+        ? `https://rent-server-pqis.onrender.com/api/v1/property/own-property?searchTerm=${searchTerm}`
+        : "https://rent-server-pqis.onrender.com/api/v1/property/own-property";
 
       const response = await fetch(url, {
         headers: {
@@ -45,7 +45,7 @@ const MyProperties = () => {
       try {
         const token = localStorage.getItem("accessToken");
         const response = await fetch(
-          `http://localhost:5000/api/v1/property/${id}`,
+          `https://rent-server-pqis.onrender.com/api/v1/property/${id}`,
           {
             method: "DELETE",
             headers: {

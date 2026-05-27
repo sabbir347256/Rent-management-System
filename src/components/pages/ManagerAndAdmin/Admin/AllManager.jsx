@@ -30,7 +30,7 @@ const AllManager = () => {
     queryKey: ["users", searchTerm, page],
     queryFn: async () => {
       const res = await fetch(
-        `http://localhost:5000/api/v1/user/all-manager?searchTerm=${searchTerm}&page=${page}&limit=${limit}`,
+        `https://rent-server-pqis.onrender.com/api/v1/user/all-manager?searchTerm=${searchTerm}&page=${page}&limit=${limit}`,
         {
           method: "GET",
           headers: getHeaders(),
@@ -44,7 +44,7 @@ const AllManager = () => {
   const mutation = useMutation({
     mutationFn: async ({ id, isApproved }) => {
       const res = await fetch(
-        `http://localhost:5000/api/v1/user/update-status/${id}`,
+        `https://rent-server-pqis.onrender.com/api/v1/user/update-status/${id}`,
         {
           method: "PATCH",
           headers: getHeaders(),

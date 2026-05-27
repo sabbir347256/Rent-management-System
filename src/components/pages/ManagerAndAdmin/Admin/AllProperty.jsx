@@ -24,7 +24,7 @@ const AllProperty = () => {
     queryFn: async () => {
       const token = localStorage.getItem("accessToken");
       const res = await fetch(
-        `http://localhost:5000/api/v1/property/allproperty?searchTerm=${searchTerm}&page=${page}&limit=${limit}`,
+        `https://rent-server-pqis.onrender.com/api/v1/property/allproperty?searchTerm=${searchTerm}&page=${page}&limit=${limit}`,
         {
           headers: {
             Authorization: `Bearer ${token}`,
@@ -44,7 +44,7 @@ const AllProperty = () => {
     mutationFn: async ({ id, status }) => {
       const token = localStorage.getItem("accessToken");
       const response = await fetch(
-        `http://localhost:5000/api/v1/property/property-status/${id}`,
+        `https://rent-server-pqis.onrender.com/api/v1/property/property-status/${id}`,
         {
           method: "PATCH",
           headers: {

@@ -10,7 +10,7 @@ const FavouriteRent = () => {
         queryKey: ['favorites', user?.userId],
         queryFn: async () => {
             const token = localStorage.getItem("accessToken");
-            const res = await fetch(`http://localhost:5000/api/v1/favourite/user-favorites/${user?.userId}`, {
+            const res = await fetch(`https://rent-server-pqis.onrender.com/api/v1/favourite/user-favorites/${user?.userId}`, {
                 method: "GET",
                 headers: {
                     "Content-Type": "application/json",

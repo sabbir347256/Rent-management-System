@@ -21,7 +21,7 @@ const Allbooking = () => {
     try {
       const token = localStorage.getItem("accessToken");
       const response = await fetch(
-        `http://localhost:5000/api/v1/booking?searchTerm=${searchTerm}&page=${currentPage}&limit=50`,
+        `https://rent-server-pqis.onrender.com/api/v1/booking?searchTerm=${searchTerm}&page=${currentPage}&limit=50`,
         {
           headers: { Authorization: `Bearer ${token}` },
         },
@@ -53,7 +53,7 @@ const Allbooking = () => {
     try {
       const token = localStorage.getItem("accessToken");
       const response = await fetch(
-        `http://localhost:5000/api/v1/booking/${id}`,
+        `https://rent-server-pqis.onrender.com/api/v1/booking/${id}`,
         {
           method: "DELETE",
           headers: { Authorization: `Bearer ${token}` },
